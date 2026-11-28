@@ -19,7 +19,6 @@
         "route-matching",
         "http",
         "psr",
-        "psr-7",
         "request-handler",
         "contract",
         "interface",
