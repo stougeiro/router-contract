@@ -43,7 +43,7 @@
     },
     "require": {
         "php": "^8.3",
-        "stougeiro/http-contract": "^4.0"
+        "stougeiro/http-contract": "^0.1"
     },
     "require-dev": {
         "phpstan/phpstan": "^2.2"
