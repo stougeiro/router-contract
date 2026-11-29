@@ -11,6 +11,9 @@ interface RouteInterface
     public function getUri(): string;
 
     /**
+     * The normalized route pattern used for matching, with placeholders
+     * intact and leading/trailing slashes trimmed (e.g. "users/{id:int}").
+     *
      * @return string
      */
     public function getMap(): string;
